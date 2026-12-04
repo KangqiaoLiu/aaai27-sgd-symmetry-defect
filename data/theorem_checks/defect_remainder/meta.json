@@ -1,0 +1,34 @@
+{
+  "dim": 32,
+  "train_size": 4096,
+  "steps": 180,
+  "batch_size": 64,
+  "lr": 0.025,
+  "ensemble": 10,
+  "init_scale": 0.2,
+  "target_scale": 0.75,
+  "checkpoint": 60,
+  "betas": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "eta_factors": [
+    4.0,
+    2.0,
+    1.0,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "probe_batches": 256,
+  "bound_s_grid": 9,
+  "version": "2026-07-08_v06",
+  "slopes": {
+    "0.0": -0.002237349344047882,
+    "0.5": 1.9997905817594404,
+    "1.0": 1.9997905816676849
+  },
+  "linear_floor_max": 1.4472144072658505e-16,
+  "max_bound_ratio_nonlinear": 0.9997446177217042
+}

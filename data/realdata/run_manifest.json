@@ -1,0 +1,135 @@
+{
+  "version": "2026-07-10_v01",
+  "dataset": "fashion_mnist",
+  "bridge": {
+    "dim": 784,
+    "hidden": 128,
+    "n_class": 10,
+    "train_size": 8192,
+    "batch_size": 64,
+    "lr": 0.05,
+    "steps": 600,
+    "init_scale": 0.05,
+    "divergence_threshold": 100000000.0,
+    "tag": "",
+    "ensemble": 32,
+    "loss": "squared"
+  },
+  "bridge_ce": {
+    "dim": 784,
+    "hidden": 128,
+    "n_class": 10,
+    "train_size": 8192,
+    "batch_size": 64,
+    "lr": 0.05,
+    "steps": 600,
+    "init_scale": 0.05,
+    "divergence_threshold": 100000000.0,
+    "tag": "_ce",
+    "ensemble": 16,
+    "loss": "cross_entropy"
+  },
+  "bridge_noshuffle": {
+    "dim": 784,
+    "hidden": 128,
+    "n_class": 10,
+    "train_size": 8192,
+    "batch_size": 64,
+    "lr": 0.05,
+    "steps": 600,
+    "init_scale": 0.05,
+    "divergence_threshold": 100000000.0,
+    "tag": "_noshuffle",
+    "ensemble": 8,
+    "loss": "squared",
+    "sampling": "epoch_shuffle",
+    "seed_offset": 700
+  },
+  "bridge_depth": {
+    "dim": 784,
+    "hidden": 128,
+    "n_class": 10,
+    "train_size": 8192,
+    "batch_size": 64,
+    "lr": 0.05,
+    "steps": 600,
+    "init_scale": 0.05,
+    "divergence_threshold": 100000000.0,
+    "tag": "_depth3",
+    "ensemble": 8,
+    "loss": "squared",
+    "hidden1": 128,
+    "hidden2": 64,
+    "init_scales": [
+      0.05,
+      0.12,
+      0.18
+    ]
+  },
+  "control": {
+    "dim": 784,
+    "hidden": 128,
+    "n_class": 10,
+    "train_size": 8192,
+    "batch_size": 64,
+    "lr": 0.05,
+    "steps": 600,
+    "init_scale": 0.05,
+    "divergence_threshold": 100000000.0,
+    "tag": "",
+    "ensemble": 24,
+    "alpha": 1.0,
+    "beta": 0.9,
+    "eps": 1e-08,
+    "control_clip": 5.0,
+    "eval_interval": 50
+  },
+  "genericity": {
+    "dim": 784,
+    "hidden": 128,
+    "n_class": 10,
+    "train_size": 8192,
+    "batch_size": 64,
+    "lr": 0.05,
+    "steps": 600,
+    "init_scale": 0.05,
+    "divergence_threshold": 100000000.0,
+    "tag": "",
+    "ensemble": 8,
+    "lr_grid": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "hidden_grid": [
+      64,
+      128,
+      256
+    ],
+    "init_grid": [
+      0.03,
+      0.05,
+      0.1
+    ]
+  },
+  "control_ablation": {
+    "dim": 784,
+    "hidden": 128,
+    "n_class": 10,
+    "train_size": 8192,
+    "batch_size": 64,
+    "lr": 0.05,
+    "steps": 600,
+    "init_scale": 0.05,
+    "divergence_threshold": 100000000.0,
+    "tag": "",
+    "ensemble": 12,
+    "alpha": 1.0,
+    "beta": 0.9,
+    "eps": 1e-08,
+    "control_clip": 5.0
+  },
+  "run": {
+    "show_progress": true
+  }
+}

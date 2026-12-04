@@ -1,0 +1,25 @@
+axis,feature,target,target_label,n_windows,baseline_r2,augmented_r2,delta_r2,delta_r2_std,n_train,n_test,n_folds
+lr,abs_defect_rate,future_abs_log_ratio_rate,future log-ratio rate,4864,0.6043791039678506,0.6077558489843609,0.0033767450165103075,0.005672431108315566,3648,1216,4
+lr,abs_defect_rate,future_layer_radial_fraction,future radial fraction,4864,0.43472271767365067,0.43461112727050655,-0.00011159040314412394,8.702597757413795e-05,3648,1216,4
+lr,abs_defect_rate,future_symmetry_tangent_rate,future symmetry tangent,4864,,,,,0,0,0
+lr,abs_defect_rate,future_abs_excursion_gain,future excursion gain,4864,0.7329751667529183,0.7743118623435352,0.04133669559061692,0.018277183217346667,3648,1216,4
+lr,abs_stoch_defect_rate,future_abs_log_ratio_rate,future log-ratio rate,4864,0.6043791039678506,0.6077558489843824,0.0033767450165318458,0.005672431108288245,3648,1216,4
+lr,abs_stoch_defect_rate,future_layer_radial_fraction,future radial fraction,4864,0.43472271767365067,0.4346111272705066,-0.00011159040314406843,8.702597757010844e-05,3648,1216,4
+lr,abs_stoch_defect_rate,future_symmetry_tangent_rate,future symmetry tangent,4864,,,,,0,0,0
+lr,abs_stoch_defect_rate,future_abs_excursion_gain,future excursion gain,4864,0.7329751667529183,0.7743118623434939,0.04133669559057562,0.018277183217366967,3648,1216,4
+wd,abs_defect_rate,future_abs_log_ratio_rate,future log-ratio rate,4864,0.8706509925759311,0.8719579639748813,0.0013069713989501963,0.0014939947792171546,3648,1216,4
+wd,abs_defect_rate,future_layer_radial_fraction,future radial fraction,4864,0.19973080621588543,0.20003035801849894,0.00029955180261351244,0.010296296949242681,3648,1216,4
+wd,abs_defect_rate,future_symmetry_tangent_rate,future symmetry tangent,4864,0.9858842259535228,0.9900483054153928,0.004164079461870029,0.0009232010060193185,3648,1216,4
+wd,abs_defect_rate,future_abs_excursion_gain,future excursion gain,4864,0.9455358125547887,0.987612693770294,0.042076881215505346,0.013332330744589012,3648,1216,4
+wd,abs_stoch_defect_rate,future_abs_log_ratio_rate,future log-ratio rate,4864,0.8706509925759311,0.8715881487923064,0.0009371562163752456,0.005289141304538807,3648,1216,4
+wd,abs_stoch_defect_rate,future_layer_radial_fraction,future radial fraction,4864,0.19973080621588543,0.19769381945116835,-0.002036986764717086,0.0015543860762762662,3648,1216,4
+wd,abs_stoch_defect_rate,future_symmetry_tangent_rate,future symmetry tangent,4864,0.9858842259535228,0.9858721499449253,-1.2076008597428078e-05,0.00017742461259423063,3648,1216,4
+wd,abs_stoch_defect_rate,future_abs_excursion_gain,future excursion gain,4864,0.9455358125547887,0.9464251078500618,0.0008892952952731514,0.00043155279913237586,3648,1216,4
+clip,abs_defect_rate,future_abs_log_ratio_rate,future log-ratio rate,4864,0.8081410141992642,0.8438457162593196,0.03570470206005538,0.015457117821532014,3648,1216,4
+clip,abs_defect_rate,future_layer_radial_fraction,future radial fraction,4864,0.4296655434991741,0.43022446070474646,0.0005589172055723846,0.002350108944459687,3648,1216,4
+clip,abs_defect_rate,future_symmetry_tangent_rate,future symmetry tangent,4864,,,,,0,0,0
+clip,abs_defect_rate,future_abs_excursion_gain,future excursion gain,4864,0.683851259487668,0.8601482669448969,0.17629700745722887,0.01816328941514668,3648,1216,4
+clip,abs_stoch_defect_rate,future_abs_log_ratio_rate,future log-ratio rate,4864,0.8081410141992642,0.8438457162592905,0.035704702060026294,0.015457117821531011,3648,1216,4
+clip,abs_stoch_defect_rate,future_layer_radial_fraction,future radial fraction,4864,0.4296655434991741,0.4302244607047281,0.0005589172055540104,0.0023501089444350493,3648,1216,4
+clip,abs_stoch_defect_rate,future_symmetry_tangent_rate,future symmetry tangent,4864,,,,,0,0,0
+clip,abs_stoch_defect_rate,future_abs_excursion_gain,future excursion gain,4864,0.683851259487668,0.8601482669449347,0.17629700745726673,0.018163289415201695,3648,1216,4

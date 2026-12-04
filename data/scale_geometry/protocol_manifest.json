@@ -1,0 +1,23 @@
+{
+  "version": "2026-07-08_v06",
+  "run_id": "current",
+  "exact_scenarios": [
+    "lr=0.020",
+    "lr=0.040",
+    "lr=0.080",
+    "lr=0.120",
+    "wd=0.0e+00",
+    "wd=2.0e-04",
+    "wd=8.0e-04",
+    "wd=2.0e-03",
+    "clip=inf",
+    "clip=1.00",
+    "clip=0.50",
+    "clip=0.25"
+  ],
+  "exact_predictive_horizon_points": 4,
+  "exact_predictive_window_stride": 4,
+  "matched_eff_bins": 4,
+  "matched_progress_bins": 4,
+  "matched_orbit_bins": 3
+}

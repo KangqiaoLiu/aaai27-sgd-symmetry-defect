@@ -1,0 +1,4 @@
+method,alpha,divergence_rate,paired_auc_abs_excursion_ratio_vs_sgd,paired_final_loss_gap_vs_sgd,paired_final_test_acc_gap_vs_sgd,worse_than_sgd_seeds,better_than_sgd_seeds
+sgd,0.0,0.0,1.0,0.0,0.0,0,0
+rwbc,1.0,0.0,0.2861627998060044,-1.019678642679341e-07,-5.833333333332691e-05,0,12
+dwc_f,1.0,0.0,0.02600477006314157,8.7075232043284e-08,5.833333333333385e-05,0,12

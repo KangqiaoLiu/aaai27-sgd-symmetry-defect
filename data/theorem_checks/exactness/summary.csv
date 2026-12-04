@@ -1,0 +1,2 @@
+eta,cum_obs_end,cum_exact_end,cum_second_end,cum_noise_end,gap_exact_minus_second_end,resid_second_end_mean,resid_second_end_t,resid_exact_end_mean,resid_exact_end_t,exact_wins_vs_second,rmse_ratio_exact_over_second_median,rmse_noise_median,ident_resid_max,ensemble
+0.05,-0.015524069542321219,-0.01595036653794555,-0.01595140895568341,-0.008448695753702856,1.0424177378597874e-06,0.00042733941336219175,1.1928248203268021,0.0004262969956243319,1.1899969580342493,16,0.9999582047748234,0.010646261940427353,3.488329958459896e-08,32

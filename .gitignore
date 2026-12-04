@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+experiments/*/outputs/
+/data_cache/cifar10/
+/environment/
+!/data_cache/fashion_mnist/
+!/data_cache/fashion_mnist/**

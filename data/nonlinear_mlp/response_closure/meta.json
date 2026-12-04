@@ -1,0 +1,30 @@
+{
+  "dim": 16,
+  "hidden": 32,
+  "teacher_hidden": 8,
+  "train_size": 2048,
+  "batch_size": 32,
+  "lr": 0.05,
+  "steps": 400,
+  "init_scale": 0.3,
+  "target_scale": 1.0,
+  "divergence_threshold": 1000000.0,
+  "tag": "",
+  "ensemble": 32,
+  "kick_steps": [
+    20,
+    120,
+    240
+  ],
+  "max_lag": 40,
+  "probes_lhs": 48,
+  "probes_rhs": 48,
+  "finite_diff_h": 1e-05,
+  "max_abs_z_closure": 3.423771416373969,
+  "max_abs_z_closure_positive_lag": 2.1614273025100936,
+  "min_abs_z_conserved_final_lag": 2.008579476586623,
+  "max_abs_z_conserved_final_lag": 6.67691723926076,
+  "conserved_rel_gap_final_lag_min": 0.0004494714090271091,
+  "conserved_rel_gap_final_lag_max": 0.00831959384551941,
+  "crn_max_rel_residual": 0.000806920459906743
+}

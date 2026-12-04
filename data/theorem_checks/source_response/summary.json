@@ -1,0 +1,49 @@
+{
+  "config": {
+    "dim": 32,
+    "train_size": 4096,
+    "batch_size": 64,
+    "lr": 0.025,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "k0": 20,
+    "taus": [
+      40,
+      60
+    ],
+    "ensemble": 48,
+    "probes": 40,
+    "eps": 0.002
+  },
+  "elapsed_sec": 177.59130311012268,
+  "per_tau": {
+    "40": {
+      "contact": -2.570176370175439,
+      "acc_nonconservation_lhs": -0.016745287057987817,
+      "acc_nonconservation_lhs_sem": 0.005354653125078782,
+      "acc_nonconservation_rhs": -0.01672353716653252,
+      "acc_nonconservation_rhs_sem": 0.005321702595053516,
+      "z_acc_lhs": -3.127240302375599,
+      "z_acc_rhs": -3.1425163033494066,
+      "z_acc_lhs_minus_rhs": -0.0740902897800758,
+      "max_abs_z_closure": 1.6516545717044113,
+      "max_abs_z_conserved": 3.160791327608796,
+      "max_abs_z_conserved_noncontact": 3.160791327608796,
+      "crn_max_rel": 1.551541638377809e-13
+    },
+    "60": {
+      "contact": -2.5879568282282004,
+      "acc_nonconservation_lhs": 0.0012848291691595671,
+      "acc_nonconservation_lhs_sem": 0.009993545944949693,
+      "acc_nonconservation_rhs": 0.0016789143278371221,
+      "acc_nonconservation_rhs_sem": 0.009884909024712169,
+      "z_acc_lhs": 0.1285658940517369,
+      "z_acc_rhs": 0.1698462093722718,
+      "z_acc_lhs_minus_rhs": -1.0711810283162715,
+      "max_abs_z_closure": 2.0382231681616543,
+      "max_abs_z_conserved": 7.55813809288927,
+      "max_abs_z_conserved_noncontact": 7.55813809288927,
+      "crn_max_rel": 2.1436282222983296e-13
+    }
+  }
+}

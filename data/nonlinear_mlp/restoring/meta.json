@@ -1,0 +1,19 @@
+{
+  "dim": 16,
+  "hidden": 32,
+  "teacher_hidden": 8,
+  "train_size": 2048,
+  "batch_size": 32,
+  "lr": 0.05,
+  "steps": 400,
+  "init_scale": 0.3,
+  "target_scale": 1.0,
+  "divergence_threshold": 1000000.0,
+  "tag": "",
+  "ensemble": 12,
+  "orbit_rhos": [
+    -0.6,
+    0.0,
+    0.6
+  ]
+}

@@ -1,0 +1,5 @@
+method,paired_auc_abs_excursion_ratio_vs_sgd,worse_than_sgd_seeds,better_than_sgd_seeds,paired_final_loss_gap_vs_sgd,divergence_rate,ensemble
+sgd,1.0,0,0,0.0,0.0,12
+rwbc,1.5165921104974964,10,2,-2.3075943574498345e-07,0.0,12
+rwbc_oracle,1.5575783117308342,10,2,-2.568437661813287e-07,0.0,12
+rwbc_noema,1.567395731045494,10,2,-2.5348300288404363e-07,0.0,12

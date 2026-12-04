@@ -1,0 +1,50 @@
+{
+  "version": "2026-07-08_v06",
+  "preset": "paper",
+  "algorithm": {
+    "dim": 32,
+    "train_size": 4096,
+    "steps": 640,
+    "batch_size": 32,
+    "lr": 0.025,
+    "ensemble": 12,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "orbit_rho_init": 1.0,
+    "alpha_grid": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "controller_families": [
+      "rwbc",
+      "dwc_f",
+      "dwc_o",
+      "dwc_a",
+      "dwc_f_ind"
+    ],
+    "trajectory_alpha": 1.0,
+    "beta": 0.9,
+    "eps": 1e-08,
+    "sensitivity_floor": 1e-08,
+    "adaptive_gain_cap": 2.5,
+    "control_clip": 5.0,
+    "eval_interval": 16,
+    "divergence_threshold": 1000000.0
+  },
+  "plot": {
+    "dpi": 200,
+    "figsize_main": [
+      7.6,
+      6.8
+    ],
+    "figsize_summary": [
+      7.6,
+      6.8
+    ]
+  },
+  "run": {
+    "show_progress": true
+  }
+}

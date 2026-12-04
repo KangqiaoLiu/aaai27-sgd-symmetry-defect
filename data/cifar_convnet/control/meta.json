@@ -1,0 +1,26 @@
+{
+  "c1": 16,
+  "c2": 32,
+  "n_class": 10,
+  "train_size": 4096,
+  "batch_size": 64,
+  "lr": 0.1,
+  "steps": 600,
+  "init_scales": [
+    0.15,
+    0.1,
+    0.2
+  ],
+  "divergence_threshold": 100000000.0,
+  "tag": "",
+  "ensemble": 12,
+  "alpha": 1.0,
+  "beta": 0.9,
+  "eps": 1e-08,
+  "control_clip": 5.0,
+  "methods": [
+    "sgd",
+    "rwbc",
+    "dwc_f"
+  ]
+}

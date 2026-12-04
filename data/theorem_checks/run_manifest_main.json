@@ -1,0 +1,160 @@
+{
+  "version": "2026-07-08_v06",
+  "preset": "paper",
+  "bridge": {
+    "dim": 32,
+    "train_size": 4096,
+    "steps": 220,
+    "batch_size": 64,
+    "lr": 0.025,
+    "ensemble": 100,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "smooth_window": 25
+  },
+  "response": {
+    "dim": 32,
+    "train_size": 4096,
+    "steps": 180,
+    "batch_size": 64,
+    "lr": 0.025,
+    "ensemble": 20,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "pulse_h": 0.001,
+    "pulse_h_values": [
+      0.002,
+      0.001,
+      0.0005
+    ],
+    "pulse_steps": [
+      20,
+      55,
+      90,
+      125
+    ],
+    "response_window": 18,
+    "probe_lags": [
+      1,
+      5
+    ]
+  },
+  "balance": {
+    "dim": 32,
+    "train_size": 4096,
+    "steps": 720,
+    "batch_size": 16,
+    "lr": 0.025,
+    "ensemble": 12,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "orbit_rhos": [
+      -1.2,
+      -0.6,
+      0.0,
+      0.6,
+      1.2
+    ]
+  },
+  "observable_defect": {
+    "dim": 32,
+    "train_size": 4096,
+    "steps": 180,
+    "batch_size": 64,
+    "lr": 0.025,
+    "ensemble": 10,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "checkpoint_steps": [
+      0,
+      30,
+      60,
+      90,
+      120,
+      150,
+      180
+    ],
+    "probe_batches_lhs": 256,
+    "probe_batches_rhs": 256,
+    "finite_diff_h": 0.001,
+    "eta_factors": [
+      4.0,
+      2.0,
+      1.0,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "eta_probe_batches": 256,
+    "eta_checkpoint": 60
+  },
+  "response_closure": {
+    "dim": 32,
+    "train_size": 4096,
+    "steps": 180,
+    "batch_size": 64,
+    "lr": 0.025,
+    "ensemble": 16,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "kick_steps": [
+      20,
+      60,
+      120
+    ],
+    "max_lag": 40,
+    "probes_lhs": 48,
+    "probes_rhs": 48,
+    "finite_diff_h": 0.001
+  },
+  "defect_remainder": {
+    "dim": 32,
+    "train_size": 4096,
+    "steps": 180,
+    "batch_size": 64,
+    "lr": 0.025,
+    "ensemble": 10,
+    "init_scale": 0.2,
+    "target_scale": 0.75,
+    "checkpoint": 60,
+    "betas": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "eta_factors": [
+      4.0,
+      2.0,
+      1.0,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "probe_batches": 256,
+    "bound_s_grid": 9
+  },
+  "plot": {
+    "dpi": 200,
+    "figsize_bridge": [
+      7.4,
+      6.8
+    ],
+    "figsize_response": [
+      7.4,
+      6.8
+    ],
+    "figsize_balance": [
+      7.6,
+      6.8
+    ],
+    "figsize_observable": [
+      7.4,
+      6.4
+    ]
+  },
+  "run": {
+    "show_progress": true
+  },
+  "effective_run_id": "2026-07-08_v06",
+  "selected_target": "fig5"
+}

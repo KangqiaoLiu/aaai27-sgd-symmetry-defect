@@ -1,0 +1,33 @@
+{
+  "dim": 32,
+  "train_size": 4096,
+  "batch_size": 64,
+  "init_scale": 0.2,
+  "target_scale": 0.75,
+  "orbit_offset": 0.0,
+  "beta": 4.0,
+  "ensemble": 32,
+  "steps": 220,
+  "eta_grid": [
+    0.05
+  ],
+  "rows": [
+    {
+      "eta": 0.05,
+      "cum_obs_end": -0.015524069542321219,
+      "cum_exact_end": -0.01595036653794555,
+      "cum_second_end": -0.01595140895568341,
+      "cum_noise_end": -0.008448695753702856,
+      "gap_exact_minus_second_end": 1.0424177378597874e-06,
+      "resid_second_end_mean": 0.00042733941336219175,
+      "resid_second_end_t": 1.1928248203268021,
+      "resid_exact_end_mean": 0.0004262969956243319,
+      "resid_exact_end_t": 1.1899969580342493,
+      "exact_wins_vs_second": 16,
+      "rmse_ratio_exact_over_second_median": 0.9999582047748234,
+      "rmse_noise_median": 0.010646261940427353,
+      "ident_resid_max": 3.488329958459896e-08,
+      "ensemble": 32
+    }
+  ]
+}

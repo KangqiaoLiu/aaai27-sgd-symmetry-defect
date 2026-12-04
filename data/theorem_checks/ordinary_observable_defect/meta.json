@@ -1,0 +1,36 @@
+{
+  "dim": 32,
+  "train_size": 4096,
+  "steps": 180,
+  "batch_size": 64,
+  "lr": 0.025,
+  "ensemble": 10,
+  "init_scale": 0.2,
+  "target_scale": 0.75,
+  "checkpoint_steps": [
+    0,
+    30,
+    60,
+    90,
+    120,
+    150,
+    180
+  ],
+  "probe_batches_lhs": 256,
+  "probe_batches_rhs": 256,
+  "finite_diff_h": 0.001,
+  "eta_factors": [
+    4.0,
+    2.0,
+    1.0,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "eta_probe_batches": 256,
+  "eta_checkpoint": 60,
+  "version": "2026-07-08_v06",
+  "eta_slope_correct": 2.000000000000362,
+  "eta_slope_wrong": 1.0018469517904616,
+  "estimator_note": "LHS: central finite differences of the propagated observable along the exact rescaling orbit, batch stream rng_lhs. RHS: T_eta(L_X H) + Delta_X^eta H with the defect evaluated from the explicit formula using the analytic Jacobian-vector product DF_B X, batch stream rng_rhs (disjoint from rng_lhs)."
+}

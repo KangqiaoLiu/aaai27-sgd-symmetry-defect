@@ -1,0 +1,28 @@
+{
+  "dim": 32,
+  "train_size": 4096,
+  "steps": 180,
+  "batch_size": 64,
+  "lr": 0.025,
+  "ensemble": 20,
+  "init_scale": 0.2,
+  "target_scale": 0.75,
+  "pulse_h": 0.001,
+  "pulse_h_values": [
+    0.002,
+    0.001,
+    0.0005
+  ],
+  "pulse_steps": [
+    20,
+    55,
+    90,
+    125
+  ],
+  "response_window": 18,
+  "probe_lags": [
+    1,
+    5
+  ],
+  "version": "2026-07-08_v06"
+}

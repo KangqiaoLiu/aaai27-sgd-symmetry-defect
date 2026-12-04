@@ -1,0 +1,27 @@
+{
+  "dim": 32,
+  "train_size": 4096,
+  "steps": 180,
+  "batch_size": 64,
+  "lr": 0.025,
+  "ensemble": 16,
+  "init_scale": 0.2,
+  "target_scale": 0.75,
+  "kick_steps": [
+    20,
+    60,
+    120
+  ],
+  "max_lag": 40,
+  "probes_lhs": 48,
+  "probes_rhs": 48,
+  "finite_diff_h": 0.001,
+  "version": "2026-07-08_v06",
+  "max_abs_z_closure": 12.222389614045158,
+  "max_abs_z_closure_positive_lag": 2.0673111417141894,
+  "min_abs_z_conserved_final_lag": 0.07844036742437485,
+  "max_abs_z_conserved_final_lag": 16.39234519106325,
+  "conserved_rel_gap_final_lag_min": 0.0006332195089172511,
+  "conserved_rel_gap_final_lag_max": 0.0792074683527506,
+  "crn_max_rel_residual": 7.692113276336995e-13
+}

@@ -1,0 +1,23 @@
+{
+  "dim": 784,
+  "hidden": 128,
+  "n_class": 10,
+  "train_size": 8192,
+  "batch_size": 64,
+  "lr": 0.05,
+  "steps": 600,
+  "init_scale": 0.05,
+  "divergence_threshold": 100000000.0,
+  "tag": "",
+  "ensemble": 12,
+  "alpha": 1.0,
+  "beta": 0.9,
+  "eps": 1e-08,
+  "control_clip": 5.0,
+  "methods": [
+    "sgd",
+    "rwbc",
+    "rwbc_oracle",
+    "rwbc_noema"
+  ]
+}

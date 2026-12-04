@@ -1,0 +1,49 @@
+{
+  "protocol": "P1-2 downstream utility of DWC-F: effective-LR / log-ratio stability under weight decay",
+  "dim": 48,
+  "train_size": 4096,
+  "steps": 960,
+  "batch_size": 24,
+  "ensemble": 48,
+  "init_scale": 0.18,
+  "target_scale": 0.8,
+  "orbit_rho_init": 1.15,
+  "base_lr": 0.045,
+  "wd_sweep": [
+    0.0002,
+    0.0008,
+    0.002
+  ],
+  "dwc_beta": 0.9,
+  "dwc_eps": 1e-08,
+  "dwc_control_clip": 5.0,
+  "alpha_primary": 1.0,
+  "alpha_grid": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "tail_fraction": 0.25,
+  "seed_family": "81000/82000/83000 + seed (disjoint from scale_geometry [1000-3999] and defect_control [31000-34999])",
+  "elapsed_sec": 18.182880917,
+  "paired_seed_counts": [
+    {
+      "weight_decay": 0.0002,
+      "n_common_seeds": 48,
+      "n_both_converged": 48,
+      "divergence_rate_sgd_wd": 0.0
+    },
+    {
+      "weight_decay": 0.0008,
+      "n_common_seeds": 48,
+      "n_both_converged": 48,
+      "divergence_rate_sgd_wd": 0.0
+    },
+    {
+      "weight_decay": 0.002,
+      "n_common_seeds": 48,
+      "n_both_converged": 48,
+      "divergence_rate_sgd_wd": 0.0
+    }
+  ]
+}

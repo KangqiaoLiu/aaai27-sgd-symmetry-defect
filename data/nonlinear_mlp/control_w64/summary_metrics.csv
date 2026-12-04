@@ -1,0 +1,4 @@
+method,alpha,divergence_rate,paired_auc_abs_excursion_ratio_vs_sgd,paired_mean_abs_raw_drift_ratio_vs_sgd,paired_final_loss_gap_vs_sgd
+sgd,0.0,0.0,1.0,1.0,0.0
+rwbc,1.0,0.0,0.4907752718051918,0.776656884887045,3.0111389532253008e-05
+dwc_f,1.0,0.0,0.035625444041020464,0.8261373506108027,6.091174988696619e-05

@@ -1,0 +1,82 @@
+{
+  "dim": 32,
+  "train_size": 4096,
+  "steps": 640,
+  "batch_size": 32,
+  "lr": 0.025,
+  "ensemble": 12,
+  "init_scale": 0.2,
+  "target_scale": 0.75,
+  "orbit_rho_init": 1.0,
+  "alpha_grid": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "controller_families": [
+    "rwbc",
+    "dwc_f",
+    "dwc_o",
+    "dwc_a",
+    "dwc_f_ind"
+  ],
+  "trajectory_alpha": 1.0,
+  "beta": 0.9,
+  "eps": 1e-08,
+  "sensitivity_floor": 1e-08,
+  "adaptive_gain_cap": 2.5,
+  "control_clip": 5.0,
+  "eval_interval": 16,
+  "divergence_threshold": 1000000.0,
+  "version": "2026-07-08_v06",
+  "methods": [
+    "sgd",
+    "rwbc_a0.25",
+    "rwbc_a0.50",
+    "rwbc_a0.75",
+    "rwbc_a1.00",
+    "dwc_f_a0.25",
+    "dwc_f_a0.50",
+    "dwc_f_a0.75",
+    "dwc_f_a1.00",
+    "dwc_o_a0.25",
+    "dwc_o_a0.50",
+    "dwc_o_a0.75",
+    "dwc_o_a1.00",
+    "dwc_a_a0.25",
+    "dwc_a_a0.50",
+    "dwc_a_a0.75",
+    "dwc_a_a1.00",
+    "dwc_f_ind_a0.25",
+    "dwc_f_ind_a0.50",
+    "dwc_f_ind_a0.75",
+    "dwc_f_ind_a1.00"
+  ],
+  "selected_trajectory_labels": [
+    "sgd",
+    "rwbc_a1.00",
+    "dwc_f_a1.00",
+    "dwc_o_a1.00",
+    "dwc_a_a1.00"
+  ],
+  "protocol": {
+    "paired_batches": true,
+    "paired_initialization": true,
+    "paired_dataset": true,
+    "same_lr_batch_size_steps_across_methods": true,
+    "controller_hyperparameters_swept": [
+      "alpha"
+    ],
+    "controller_hyperparameters_fixed": {
+      "beta": 0.9,
+      "eps": 1e-08,
+      "sensitivity_floor": 1e-08,
+      "adaptive_gain_cap": 2.5,
+      "control_clip": 5.0
+    },
+    "evaluation_uses_full_dataset_loss_and_full_dataset_score": true,
+    "primary_algorithm_metric": "symmetry excursion attenuation relative to the shared initial orbit coordinate",
+    "secondary_observable_metric": "one-step drift magnitude of the ordinary orbit observable H = 0.5*(||a||^2+||b||^2)"
+  }
+}

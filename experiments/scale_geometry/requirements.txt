@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+tqdm>=4.66
+scipy>=1.13
+# Optional accelerator for the exact-geometry lane; the numpy fallback is equivalent.
+numba>=0.59
+# Needed only for the deferred --mode full batch-normalization lane.
+torch>=2.2
+scikit-learn>=1.4

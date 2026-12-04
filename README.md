@@ -1,6 +1,5 @@
-# The One-Step Symmetry Defect of Stochastic Gradient Descent
+# The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads
 
-**Where Noise-Only Diffusion Misleads**  
 Kangqiao Liu · AAAI 2027
 
 [Extended paper with the technical supplement](paper/extended-version.pdf) · [Technical supplement](paper/supplement.pdf) · [Single-document LaTeX source](paper/extended-source.tar.gz)
@@ -25,7 +24,9 @@ The experiments ran with Python 3.9.6, NumPy 2.0.2, SciPy 1.13.1, pandas 2.3.3, 
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
-``` The CIFAR-10 runs use CPU tensors in double precision. Numba accelerates the diagonal-model calculations. The scale-geometry package's optional batch-normalization experiment also uses scikit-learn.
+```
+
+The CIFAR-10 runs use CPU tensors in double precision. Numba accelerates the diagonal-model calculations. The scale-geometry package's optional batch-normalization experiment also uses scikit-learn.
 
 ## Experiments
 
@@ -38,11 +39,17 @@ python -m pip install -r requirements.txt
 | `realdata` | Fashion-MNIST, batch size, depth, loss and score-estimation comparisons |
 | `cifar_convnet` | Two symmetry channels and feedback control in the CIFAR-10 convolutional network |
 
-Each directory has a `scripts/generate_all.py` entry point. These examples reproduce the main Fashion-MNIST comparison, the diagonal-model stability experiment, and the CIFAR-10 drift measurement, respectively.
+Each directory has a `scripts/generate_all.py` entry point. The following commands reproduce the main Fashion-MNIST comparison and the diagonal-model stability experiment.
 
 ```sh
 python experiments/realdata/scripts/generate_all.py --only base
 python experiments/scale_geometry/scripts/p1_2_downstream_utility.py
+```
+
+For the CIFAR-10 drift measurement, download the dataset first:
+
+```sh
+python tools/download_cifar10.py
 python experiments/cifar_convnet/scripts/generate_all.py --only bridge
 ```
 
@@ -62,4 +69,3 @@ The script downloads the official CIFAR-10 Python archive and stores individuall
 - CIFAR-10 was prepared by Alex Krizhevsky, Vinod Nair and Geoffrey Hinton. [CIFAR-10 dataset](https://www.cs.toronto.edu/~kriz/cifar.html)
 
 The [MIT license](LICENSE) covers the author's code. The PDFs and third-party datasets retain their respective copyright and attribution.
-

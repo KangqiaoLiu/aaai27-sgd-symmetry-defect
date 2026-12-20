@@ -68,4 +68,4 @@ The script downloads the official CIFAR-10 Python archive and stores individuall
 - Fashion-MNIST was released by Han Xiao, Kashif Rasul and Roland Vollgraf at Zalando. The original IDX files and the upstream MIT notice are in `data_cache/fashion_mnist/`. [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist)
 - CIFAR-10 was prepared by Alex Krizhevsky, Vinod Nair and Geoffrey Hinton. [CIFAR-10 dataset](https://www.cs.toronto.edu/~kriz/cifar.html)
 
-The [MIT license](LICENSE) covers the author's code. The PDFs and third-party datasets retain their respective copyright and attribution.
+The [MITNC-1.0 license](LICENSE) covers the author's original code in the current distribution. The PDFs, third-party datasets (including Fashion-MNIST), and their original copyright and license notices are excluded from this grant. Rights already granted under the previous MIT license remain unaffected.
